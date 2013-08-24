@@ -19,6 +19,8 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 <tt>python setup.py install --prefix=<i>prefix</i></tt>.
 - Add <tt><i>prefix</i>/lib/python<i>X</i>.<i>Y</i>/site-packages</tt> to your <tt>PYTHONPATH</tt> variable.
 - In <tt><i>prefix</i>/lib/python<i>X</i>.<i>Y</i>/site-packages</tt>, choose an <tt>espsite.py</tt> example, copy it to <tt>espsite.py</tt>, and adjust it to your cluster setup.
+- Optional: Get the following branch of Quantum Espresso: <http://www.qe-forge.org/gf/project/q-e/scmsvn/?action=browse&path=%2Fbranches%2Fespresso-dynpy-beef%2F> via <tt>svn co --username anonymous http://qeforge.qe-forge.org/svn/q-e/branches/espresso-dynpy-beef</tt> (blank password), to take advantage of dynamic python control of Quantum Espresso and e.g. PDOS based on the tetrahedron method.
+- Optional: <tt>svn co svn://suncatls1.slac.stanford.edu/beef/trunk beef</tt> for calculating Bayesian error estimates with Quantum Espresso.
 
 [Top](#toplink)
 
