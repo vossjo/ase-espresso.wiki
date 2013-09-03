@@ -15,7 +15,7 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 
 # <a id="installation"></a>Installation
 
-- Get the ase from <https://wiki.fysik.dtu.dk/ase/> and install it along with it prerequisites.
+- Get the ase from <https://wiki.fysik.dtu.dk/ase/> and install it along with its prerequisites.
 - From within [ase-espresso](https://github.com/vossjo/ase-espresso)'s source directory, run
 <tt>python setup.py install --prefix=<i>prefix</i></tt>.
 - Add <tt><i>prefix</i>/lib/python<i>X</i>.<i>Y</i>/site-packages</tt> to your <tt>PYTHONPATH</tt> variable.
