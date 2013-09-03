@@ -27,9 +27,9 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 
 # <a id="manual"></a>Manual
 
-- [espresso calculator class](espresso calculator class)
-- [multiespresso class](multiespresso class)
-- [vibespresso class](vibespresso class)
+- [espresso calculator class](espresso-calculator-class)
+- [multiespresso class](multiespresso-class)
+- [vibespresso class](vibespresso-class)
 
 [Top](#toplink)
 
