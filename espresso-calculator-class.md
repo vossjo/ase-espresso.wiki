@@ -452,6 +452,44 @@ ase.calculators.general.Calculator --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
+          <td><span class="summary-sig"><a name="save_flev_output"></a><span class="summary-sig-name">save_flev_output</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">filename</span>=<span class="summary-sig-default">'calc.tgz'</span>)</span><br />
+      Save the contents of calc.save directory + Fermi level &amp; on-site 
+      density matrices (if present).</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="load_flev_output"></a><span class="summary-sig-name">load_flev_output</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">filename</span>=<span class="summary-sig-default">'calc.tgz'</span>)</span><br />
+      Restore the contents of previously saved calc.save directory + Fermi 
+      level &amp; on-site density matrices (if present).</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
           <td><span class="summary-sig"><a name="save_chg"></a><span class="summary-sig-name">save_chg</span>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">filename</span>=<span class="summary-sig-default">'chg.tgz'</span>)</span><br />
       Save charge density.</td>
@@ -1615,6 +1653,26 @@ ase.calculators.general.Calculator --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
+          <td><span class="summary-sig"><a name="generate_dummy_data"></a><span class="summary-sig-name">generate_dummy_data</span>(<span class="summary-sig-arg">self</span>)</span><br />
+      Generate calc.save/data-file.xml, with non-sense electronic 
+      dispersion data (1-kpoint and 1 unconverged band), to be able to 
+      extract charge-density-only-dependent output data in case only the 
+      charge-density was stored.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
           <td><span class="summary-sig"><a name="get_world"></a><span class="summary-sig-name">get_world</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
@@ -2510,3 +2568,4 @@ svn co --username anonymous http://qeforge.qe-forge.org/svn/q-e/branches/espress
   </dl>
 </td></tr></table>
 </div>
+<br />
