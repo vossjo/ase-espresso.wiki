@@ -4,3 +4,9 @@ Store the charge density with <tt>calc.save_chg(<i>filename</i>)</tt> and reload
 
 - How do I initialize a non-self-consistent calculation with the Kohn-Sham potential from a previous calculation?<BR>
 Preferably use <tt>save_flev_chg</tt>/<tt>load_flev_chg</tt> so that the Fermi level <i>E</i><sub>F</sub> is stored in addition to the charge density, and band structure or density of states can be plotted with respect to <i>E</i><sub>F</sub>. See the [[Band structure calculation example]].
+
+### Things to consider when switching from Dacapo to Espresso
+- Density cut-offs are defined differently in Dacapo and Espresso; when using ultrasofts or PAWs the rule of thumb for Espresso is dw=10*pw (when only norm-conserving pseudopotentials are used dw must be 4*pw.)
+- Dacapo will turn on k-point parallelization automatically, use <tt>parflags='-npool <i>number_of_nodes</i>'</tt> to turn on k-point-/spin-parallelization in Espresso (make sure you have enough k-points to distribute (evenly)).
+- With equivalent parameters and when using the same ultrasofts, total energies from Dacapo and Espresso can be compared. Note, however, that the default MP k-point grids of the form <i>n</i><sub>1</sub>x<i>n</i><sub>2</sub>x<i>n</i><sub>3</sub> with any <i>n<sub>i</sub></i> even are different because Espresso centers at &Gamma; (unless a non-zero kptshift is specified), while Dacapo does not perform centering.
+- Espresso's default charge-density mixing parameter is large (70%). Espresso's mixer is actually able to handle this and it generally works well for bulk systems, but for slab calculations 30% is a safer choice (<tt>convergence={'mixing':0.3}</tt>; adding a preconditioner via <tt>'mixing_mode':'local-TF'</tt> can further improve convergence for slab calculations).
