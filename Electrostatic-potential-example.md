@@ -121,3 +121,4 @@ plt.show()
 # If you'd prefer to save the plot, highlight the line above and uncomment the line below
 #plt.savefig('potential_analysis.png')
 ```
+The end result should look something like this:
