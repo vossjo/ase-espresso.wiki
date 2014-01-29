@@ -40,6 +40,7 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 # <a id="tutorials"></a>Tutorials
 
 - [[Band structure calculation example]]
+- [[Electrostatic potential example]]
 - ase-related tutorials in general can be found [here](https://wiki.fysik.dtu.dk/ase/tutorials/tutorials.html).
 
 [Top](#toplink)
