@@ -28,7 +28,7 @@ slab = fcc100('Pt', size=(2,2,3), vacuum=10.0)
 # (Tailor for desired settings and accuracy)
 calc = espresso(pw=400 , # Plane wave cutoff
                 dw=4000, # Density wave cutoff
-                kpts=(4,4,1), # k-point (momentum space) sampling
+                kpts=(3,3,1), # k-point (momentum space) sampling
                 xc='RPBE', #Exchange-correlation functional
                 dipole={'status':True}, # Includes dipole correction (necessary for surfaces)
                 outdir='pt100_analysis') # Espresso-generated files will be put here
@@ -50,5 +50,5 @@ potential = calc.extract_total_potential()
 potential_file=open('potential.pickle','w')
 pickle.dump(potential,potential_file)
 potential_file.close()
-
 ```
+Now we are done with the intensive calculations.  The following scripts will **interpret** the results and can be run easily on any computer in a matter of seconds.
