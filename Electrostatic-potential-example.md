@@ -5,7 +5,7 @@ The following script **generates** and **saves** the electrostatic potential dat
 ```python
 #######################################################
 ## Tutorial by: Andrew
-## Topic: Potential and charge density in espresso
+## Topic: Electrostatic potential in ase-espresso
 ##
 ## dependencies: ase, espresso, pickle
 ##
