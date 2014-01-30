@@ -180,6 +180,7 @@ Here is the figure generated from the script, showing the d-states.
 ![dos](https://f.cloud.github.com/assets/6541184/2037315/ea987cdc-8969-11e3-87d3-f550cd090918.png)
 
 Here is the numbering scheme of different channels of density of states.
+
 1. For spin-unpolarized calculations:
 for l=1:
   0 sum
@@ -194,6 +195,7 @@ for l=2:
   3 dzy  
   4 dx2-y2
   5 dxy  
+
 2. For spin-polarized calculations:
 for l=1:
   0 sum up
