@@ -1,4 +1,4 @@
-In this example we will cover how to use ase-espresso to calculate density of states.
+![](https://www.dropbox.com/s/nl5jbiv73m66i8q/dos.png)In this example we will cover how to use ase-espresso to calculate density of states.
 
 The following script **generates** and **saves** the density of states.
 ```python
@@ -178,5 +178,5 @@ plt.show()
 ```
 Here is the figure generated from the script, showing the d-states.
 <p align="center">
-[[dos.png]]
+[[https://www.dropbox.com/s/nl5jbiv73m66i8q/dos.png]]
 </p>
