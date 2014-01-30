@@ -179,7 +179,7 @@ plt.show()
 Here is the figure generated from the script, showing the d-states.
 ![dos](https://f.cloud.github.com/assets/6541184/2037315/ea987cdc-8969-11e3-87d3-f550cd090918.png)
 
-Here is the numbering scheme of different channels of density of states.
+Note: The tetrahedra method can be used by turn on the flag in the pdos calculator as shown above. It usually requires more k-points. It is also very important to know the numbering scheme of different channels of density of states.
 ```python
 1. For spin-unpolarized calculations:
 for l=1:
