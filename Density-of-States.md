@@ -178,3 +178,51 @@ plt.show()
 ```
 Here is the figure generated from the script, showing the d-states.
 ![dos](https://f.cloud.github.com/assets/6541184/2037315/ea987cdc-8969-11e3-87d3-f550cd090918.png)
+
+Here is the numbering scheme of different channels of density of states.
+1. For spin-unpolarized calculations:
+for l=1:
+  0 sum
+  1 pz
+  2 px
+  3 py
+
+for l=2:
+  0 sum
+  1 dz2 
+  2 dzx 
+  3 dzy  
+  4 dx2-y2
+  5 dxy  
+2. For spin-polarized calculations:
+for l=1:
+  0 sum up
+  1 sum down
+
+  2 pz up
+  3 pz down
+
+  4 px up
+  5 px down
+
+  6 py up
+  7 py down
+
+for l=2:
+  0 sum up
+  1 sum down
+
+  2 dz2 up
+  3 dz2 down
+
+  4 dzx up
+  5 dzx down
+
+  6 dzy up
+  7 dzy down
+
+  8 dx2-y2 up
+  9 dx2-y2 down
+
+  10 dxy up
+  11 dxy down
