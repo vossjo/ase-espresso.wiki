@@ -105,6 +105,7 @@ for z in range(n_z):
                 for y in range(n_y):
                         temp+=v[x][y][z] # Sums the potential at all points in an X-Y plane
         temp = temp / (n_x*n_y) # Divides by the total number of points
+        temp = temp * 13.605693 # Conversion from Ry to V
         potential.append( temp ) # Stores the value for average potential at this Z position
 
 # Translates the indices of points along the Z axis into real-space positions
