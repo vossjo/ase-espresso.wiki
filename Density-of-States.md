@@ -228,4 +228,3 @@ for l=2:
 
   10 dxy up
   11 dxy down
-```python
