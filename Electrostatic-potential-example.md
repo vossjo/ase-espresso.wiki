@@ -123,3 +123,6 @@ plt.show()
 #plt.savefig('potential_analysis.png')
 ```
 The end result should look something like this:
+<p align="center">
+[[potential_analysis.png]]
+</p>
