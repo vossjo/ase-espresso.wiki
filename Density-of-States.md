@@ -1,7 +1,6 @@
-In this example we will cover how to use ase-espresso to calculate density of states with real calculations. I am just tired of CO in the box example. :)
+In this example we will cover how to use ase-espresso to calculate density of states.
 
 The following script **generates** and **saves** the density of states.
-
 ```python
 #######################################################
 ## Tutorial by: Hongliang Xin
@@ -98,16 +97,15 @@ if False:
     pickle.dump(dos, f)
     f.close()
 ```
-The following script will plot the density of d-states of a surface Pd atoms saved in the pickle file.
+The following script will plot the density of d-states saved in the pickle file.
 ```python
 #######################################################
 ## Tutorial by: Hongliang Xin
-## Topic: Plotting the density of states data from
-##        ase-espresso
+## Topic: Plotting the density of states data from ase-espresso
 ##
 ## dependencies: pickle, matplotlib, numpy
 ##
-## Plots the d density of states of a surface Pd atom of Pd(111) slab
+## Plots the d density of states of a surface Pd atom in Pd(111) slab
 #######################################################
 
 #!/usr/bin/env python
@@ -175,7 +173,7 @@ wspace = 0.35   # the amount of width reserved for blank space between subplots
 hspace = 0.35   # the amount of height reserved for white space between subplots
 subplots_adjust(left=left, bottom=bottom, right=right, top=top, wspace=wspace, hspace=hspace)
 
-plt.savefig('Figure_DATA.pdf', format='pdf')
+plt.savefig('dos.png', format='png')
 plt.show()
 ```
 Here is the figure generated from the script, showing the d-states.
