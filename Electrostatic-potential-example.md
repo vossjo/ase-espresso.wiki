@@ -28,9 +28,9 @@ slab = fcc100('Pt', size=(2,2,3), vacuum=10.0)
 # (Tailor for desired settings and accuracy)
 calc = espresso(pw=400 , # Plane wave cutoff
                 dw=4000, # Density wave cutoff
-                kpts=(3,3,1), # k-point (momentum space) sampling
+                kpts=(3,3,1), # (rather sparse) k-point (Brillouin) sampling
                 xc='RPBE', #Exchange-correlation functional
-                dipole={'status':True}, # Includes dipole correction (necessary for surfaces)
+                dipole={'status':True}, # Includes dipole correction (necessary for asymmetric slabs)
                 outdir='pt100_analysis') # Espresso-generated files will be put here
 
 # Attach the calculator object to the atoms
@@ -105,7 +105,6 @@ for z in range(n_z):
                 for y in range(n_y):
                         temp+=v[x][y][z] # Sums the potential at all points in an X-Y plane
         temp = temp / (n_x*n_y) # Divides by the total number of points
-        temp = temp * 13.605693 # Conversion from Ry to V
         potential.append( temp ) # Stores the value for average potential at this Z position
 
 # Translates the indices of points along the Z axis into real-space positions
