@@ -197,7 +197,7 @@ for l=2 (d-orbitals):
   5 dxy  
 
 2. For spin-polarized calculations:
-for l=1:
+for l=1 (p-orbitals):
   0 sum up
   1 sum down
 
@@ -210,7 +210,7 @@ for l=1:
   6 py up
   7 py down
 
-for l=2:
+for l=2 (d-orbitals):
   0 sum up
   1 sum down
 
