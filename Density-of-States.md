@@ -182,13 +182,13 @@ Here is the figure generated from the script, showing the d-states.
 Note: The tetrahedra method can be used by turn on the flag in the pdos calculator as shown above. It usually requires more k-points. It is also very important to know the numbering scheme of different channels of density of states.
 ```python
 1. For spin-unpolarized calculations:
-for l=1:
+for l=1 (p-orbitals):
   0 sum
   1 pz
   2 px
   3 py
 
-for l=2:
+for l=2 (d-orbitals):
   0 sum
   1 dz2 
   2 dzx 
