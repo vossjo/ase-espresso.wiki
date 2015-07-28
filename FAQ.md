@@ -11,3 +11,15 @@ Preferably use <tt>save_flev_chg</tt>/<tt>load_flev_chg</tt> so that the Fermi l
 - With equivalent parameters and when using the same ultrasofts, total energies from Dacapo and Espresso can be compared. Note, however, that the default MP k-point grids of the form <i>n</i><sub>1</sub>x<i>n</i><sub>2</sub>x<i>n</i><sub>3</sub> with any <i>n<sub>i</sub></i> even are different because Espresso centers at &Gamma; (unless a non-zero kptshift is specified), while Dacapo does not perform centering.
 - Espresso's default charge-density mixing parameter is large (70%). Espresso's mixer is actually able to handle this and it generally works well for bulk systems, but for slab calculations 30% is a safer choice (<tt>convergence={'mixing':0.3}</tt>; adding a preconditioner via <tt>'mixing_mode':'local-TF'</tt> can further improve convergence for slab calculations).
 - Default pseudopotentials are not all identical to Dacapo ones; make sure to check the minimum recommended cutoffs and run convergence tests accordingly.
+
+### Using the interface to only create input for pw.x to run pw.x separately without the ase-espresso interface
+- The following snippet will setup a simple <tt>pw.inp</tt> file (with most parameters at their default values)
+```python
+from espresso import espresso
+from ase.lattice import bulk
+atoms = bulk('Pt','fcc',4.0)
+calc = espresso(pw=400,nbands=24,kpts=(12,12,12),mode='scf',onlycreatepwinp='pwscf.inp')
+calc.initialize(atoms)
+```
+- Constraints on coordinates supported by Quantum Espresso are translated from ase constraints.
+- More complex contraints require <tt>pw.x</tt> to be run by <tt>ase-espresso</tt>, which requires <tt>espsite.py</tt> to be configured for the computers used (there are examples for this file for several schedulers in the git checkout).
