@@ -18,7 +18,8 @@ Preferably use <tt>save_flev_chg</tt>/<tt>load_flev_chg</tt> so that the Fermi l
 from espresso import espresso
 from ase.lattice import bulk
 atoms = bulk('Pt','fcc',4.0)
-calc = espresso(pw=400,nbands=24,kpts=(12,12,12),mode='scf',onlycreatepwinp='pwscf.inp')
+calc = espresso(pw=400,nbands=24,kpts=(12,12,12),mode='scf',
+    onlycreatepwinp='pwscf.inp')
 calc.initialize(atoms)
 ```
 - Constraints on coordinates supported by Quantum Espresso are translated from ase constraints.
