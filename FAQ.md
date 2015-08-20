@@ -5,6 +5,8 @@ Store the charge density with <tt>calc.save_chg(<i>filename</i>)</tt> and reload
 - How do I initialize a non-self-consistent calculation with the Kohn-Sham potential from a previous calculation?<BR>
 Preferably use <tt>save_flev_chg</tt>/<tt>load_flev_chg</tt> so that the Fermi level <i>E</i><sub>F</sub> is stored in addition to the charge density, and band structure or density of states can be plotted with respect to <i>E</i><sub>F</sub>. See the [[Band structure calculation example]].
 
+- Is the symmetry of the system conserved when using the ASE-optimizer and activating the use of symmetry, which is the default (nosym=False)? No, the ASE-optimizer may break the symmetry and you will then end up with a system with lower symmetry. Furthermore, if that is the case, the energy of this asymmetric structure will be wrong, because Quantum Espresso will still apply the initial symmetry to the current structure. Unless you are absolutely sure that your system will stay in the initial symmetry because it is the most stable geometry, you should set nosym=True when using the ASE-optimizer.
+
 ### Things to consider when switching from Dacapo to Espresso
 - Density cut-offs are defined differently in Dacapo and Espresso; when using ultrasofts the rule of thumb for Espresso is dw=10*pw (when only norm-conserving pseudopotentials are used dw must be 4*pw.)
 - Dacapo will turn on k-point parallelization automatically, use <tt>parflags='-npool <i>number_of_nodes</i>'</tt> to turn on k-point-/spin-parallelization in Espresso (make sure you have enough k-points to distribute (evenly)).
