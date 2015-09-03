@@ -26,3 +26,6 @@ calc.initialize(atoms)
 ```
 - Constraints on coordinates supported by Quantum Espresso are translated from ase constraints.
 - More complex contraints require <tt>pw.x</tt> to be run by <tt>ase-espresso</tt>, which requires <tt>espsite.py</tt> to be configured for the computers used (there are examples for this file for several schedulers in the git checkout).
+
+### Miscellaneous
+-in ```calc_pdos```, the option ```add_higher_channels``` sometimes finds missing electrons, e.g. in the case of Mg.
