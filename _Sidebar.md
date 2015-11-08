@@ -1,1 +1,1 @@
-<img src="https://ga-beacon.appspot.com/UA-69859811-1/wiki" />
+<img src="https://ga-beacon.appspot.com/UA-69859811-1/wiki" width=0 height=0 />
