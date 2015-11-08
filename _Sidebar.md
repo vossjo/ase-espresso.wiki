@@ -1,1 +1,1 @@
-<img src="https://ga-beacon.appspot.com/UA-69859811-1/ase-espresso/wiki" />
+<img src="https://ga-beacon.appspot.com/UA-69859811-1/wiki" />
