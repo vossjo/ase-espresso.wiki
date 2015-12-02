@@ -34,6 +34,7 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 - [[vibespresso class]]
 - [[FAQ]]
 - Also make sure to consult the [ase documentation](https://wiki.fysik.dtu.dk/ase/ase/ase.html).
+- The documententation of Quantum Espresso's plane wave code <tt>pw.x</tt> can be found here:<br><http://www.quantum-espresso.org/wp-content/uploads/Doc/INPUT_PW.html><br>the documentation of the post-processing tool <tt>pp.x</tt> can be found here:<br><http://www.quantum-espresso.org/wp-content/uploads/Doc/INPUT_PP.html>
 
 [Top](#toplink)
 
