@@ -28,4 +28,4 @@ calc.initialize(atoms)
 - More complex contraints require <tt>pw.x</tt> to be run by <tt>ase-espresso</tt>, which requires <tt>espsite.py</tt> to be configured for the computers used (there are examples for this file for several schedulers in the git checkout).
 
 ### Miscellaneous
--in ```calc_pdos```, setting the option ```add_higher_channels``` to <tt>True</tt> yields better PDOS (default since <a href="https://github.com/vossjo/ase-espresso/commit/c91b4c272cccd800b0f3e49deb59d9f7ca8e24fb">c91b4c2</a>).
+- In ```calc_pdos```, setting the option ```add_higher_channels``` to <tt>True</tt> yields better PDOS (default since <a href="https://github.com/vossjo/ase-espresso/commit/c91b4c272cccd800b0f3e49deb59d9f7ca8e24fb">c91b4c2</a>).
