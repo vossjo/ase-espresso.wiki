@@ -83,15 +83,28 @@ dyn = QuasiNewton(atoms,trajectory=Traj,logfile='qn.log',restart='qn.pckl')
 dyn.run(fmax=0.05)
 
 if True:
-    dos = calc.calc_pdos(nscf=True,kpts=(12,12,1),Emin=-15.0,Emax=15.0,ngauss=0,sigma=0.2,DeltaE=0.01,tetrahedra=False,
-slab=True)
+    dos = calc.calc_pdos(nscf=True,
+                         kpts=(12,12,1),
+                         Emin=-15.0,
+                         Emax=15.0,
+                         ngauss=0,
+                         sigma=0.2,
+                         DeltaE=0.01,
+                         tetrahedra=False,
+                         slab=True)
     import pickle
     f = open('dos.pickle', 'w')
     pickle.dump(dos, f)
     f.close()
 
 if False:
-    dos = calc.calc_pdos(nscf=True,kpts=(24,24,1),Emin=-15.0,Emax=15.0,DeltaE=0.01,tetrahedra=True,slab=True)
+    dos = calc.calc_pdos(nscf=True,
+                         kpts=(24,24,1),
+                         Emin=-15.0,
+                         Emax=15.0,
+                         DeltaE=0.01,
+                         tetrahedra=True,
+                         slab=True)
     import pickle
     f = open('dos_tetra.pickle', 'w')
     pickle.dump(dos, f)
