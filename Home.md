@@ -44,6 +44,7 @@ The main purpose of the ase-espresso interface is to allow for python-controlled
 - [[Band structure calculation example]]
 - [[Electrostatic potential example]]
 - [[Density of States]]
+- [[Calculating Vibrational Modes Example]]
 - ase-related tutorials in general can be found [here](https://wiki.fysik.dtu.dk/ase/tutorials/tutorials.html).
 
 [Top](#toplink)
